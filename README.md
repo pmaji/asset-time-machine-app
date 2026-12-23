@@ -1,3 +1,16 @@
+> [!WARNING]
+> **This project is archived and no longer maintained.** It is kept for reference only.
+>
+> The app still ran when last checked in December 2026, but some of what it shows is misleading. Do not use it for investment decisions.
+>
+> - If a ticker fails to load, the previous asset's chart stays on screen.
+> - "ATH" is the highest adjusted close since the start date you pick, not the true all-time high.
+> - Prices are always labelled "$", even for assets priced in other currencies.
+> - Reused tickers show the current owner's prices. For example, FB is now an unrelated fund, not Facebook.
+> - The `explore.ipynb` notebook does not run with current versions of its packages.
+>
+> Thank you to everyone who starred, forked, and contributed. The MIT license still applies, so you are welcome to fork it.
+
 # Asset Time Machine App
 
 ## Overview
@@ -6,8 +19,6 @@
 
 Here is a teaser of the kinds of charts the app allows you to explore:
 ![Basic Asset Viz.](https://raw.githubusercontent.com/pmaji/asset-time-machine-app/master/media/test_vti_chart_screenshot_july62019.jpg)
-
-If you have questions, comments, or suggested alterations to these materials, please [open an issue here](https://github.com/pmaji/asset-time-machine-app/issues) on GitHub. 
 
 ## Setup
 
@@ -23,24 +34,3 @@ All environment management for this project is accomplished via [Anaconda](https
         - this code will spin up a [Jupyter Lab](https://jupyterlab.readthedocs.io/en/stable/) instance for interactive editing, with all settings and packages loaded
     - `python app.py`
         - this code will launch the app locally
-
-## Contribution Rules
-    
-If interested in contributing to this project, check out the [open issues](https://github.com/pmaji/asset-time-machine-app/issues) to see what we have on deck for development where you might be able to pitch in. If you have other suggestions for development or ways you'd like to contribute, please open an issue to get that conversation started. 
-
-All contributors should use their own branch (e.g. paul_dev) unless the planned contribution is small (i.e. limited to a one-off PR). Development work should be done in the dev branches, with PRs then being submitted to master for review and subsequent merging. For anyone seeking to contribute who is not familiar with GitHub, feel free to look over the basic instructions below to get started. 
-
-- create a branch and name it <yournamehere_dev>
-- clone that branch locally
-- to confirm that you're all set up:
-    - make a small test change to a file like the README.md
-    - save your changes and run the following code in your terminal
-    - `git add --all`
-    - `git commit -m "use some simple imperative commit message here"`
-    - `git push`
-    - go back to your branch on GitHub via the GUI and submit a pull request
-    - once it is approved and merged, go back to your terminal and run `git pull`
-    - once that is complete--you should see "Fast-forward" in your terminal once it's done
-    - run `git merge origin/master` to ensure you are up to date with master locally
-    - if the merge works, you should see "This branch is even with master." under your branch name on GitHub's GUI
-    - congrats; you now have working branched version control and are ready to get developping!
