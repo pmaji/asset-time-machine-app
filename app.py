@@ -242,4 +242,4 @@ def update_output(n_clicks, asset, date):
 
 
 if __name__ == '__main__':
-    app.run(debug=True, host='0.0.0.0')
+    app.run(debug=True, host='127.0.0.1')
